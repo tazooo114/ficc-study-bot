@@ -1,0 +1,32 @@
+# ─── 비밀 정보 (절대 커밋 금지) ───
+.env
+.env.*
+!.env.example
+config.json
+
+# ─── 실제 산출물 / 참고자료 (공개 제외) ───
+# 본인 저작 보고서, 외부 리서치 리포트, 양식 파일 등 바이너리 문서 일체
+*.docx
+*.pdf
+*.doc
+*.hwp
+*.pptx
+*.xlsx
+output/
+
+# ─── Python ───
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ─── 에디터 / OS ───
+.DS_Store
+.idea/
+.vscode/
+*.swp

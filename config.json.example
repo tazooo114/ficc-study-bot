@@ -1,0 +1,7 @@
+{
+    "model": "gemini-3-flash-preview",
+    "name": "본인 이름",
+    "generation": "38기",
+    "output_dir": "./output",
+    "language": "ko"
+}
